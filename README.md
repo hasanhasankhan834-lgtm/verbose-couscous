@@ -1,0 +1,2 @@
+# verbose-couscous
+FOR CLASS 10TH STUDENTS PYS NRE PAPER 
